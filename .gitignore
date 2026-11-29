@@ -1,0 +1,38 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+credentials/
+*.pem
+*.key
+google-service-account*.json
+
+# Dependencies / virtual environments
+node_modules/
+.venv/
+venv/
+env/
+
+# Build output
+dist/
+build/
+
+# Python caches and tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+
+# Logs and local data
+*.log
+data/
+*.db
+*.sqlite3
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
